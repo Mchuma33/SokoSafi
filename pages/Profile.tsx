@@ -10,10 +10,10 @@ export const Profile: React.FC<ProfileProps> = ({ onLogout }) => {
     <div className="space-y-6 pb-20">
       <div className="flex items-center gap-4 bg-slate-800 p-6 rounded-xl border border-slate-700">
         <div className="h-16 w-16 bg-emerald-600 rounded-full flex items-center justify-center text-white font-bold text-2xl">
-          JK
+          LG
         </div>
         <div>
-          <h2 className="text-xl font-bold text-white">Josphat Kamau</h2>
+          <h2 className="text-xl font-bold text-white">Lucky Gisiri</h2>
           <p className="text-slate-400 text-sm">Nakuru Farmer • 5 Acres</p>
           <div className="flex items-center gap-1 mt-1">
              <Award className="h-3 w-3 text-yellow-500" />
@@ -39,7 +39,7 @@ export const Profile: React.FC<ProfileProps> = ({ onLogout }) => {
           </div>
           <div className="flex justify-between items-center text-sm">
              <span className="text-slate-300">Next Payment</span>
-             <span className="text-white">12th Oct 2024</span>
+             <span className="text-white">12th Oct 2027</span>
           </div>
           <button className="w-full bg-emerald-600 hover:bg-emerald-500 text-white py-2 rounded-lg font-bold text-sm transition-colors">
             Manage Subscription
